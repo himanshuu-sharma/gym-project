@@ -1,0 +1,483 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset & Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #00E5FF;
+    --secondary: #00B8D4;
+    --dark: #0B0F19;
+    --dark-light: #151A26;
+    --white: #ffffff;
+    --gray: #9CA3AF;
+    --border: rgba(255, 255, 255, .08);
+    --max-width: 1200px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.section__container {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 100px 20px;
+}
+
+.section__header {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+p {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+.btn {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    background: var(--primary);
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 229, 255, .4);
+}
+
+/* =========================
+   HEADER & NAVBAR
+========================= */
+header {
+    width: 100%;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    padding: 20px 5%;
+    background: rgba(11, 15, 25, .85);
+    backdrop-filter: blur(15px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.3s ease;
+}
+
+nav.sticky {
+    padding: 12px 5%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.nav__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__logo img {
+    width: 160px;
+}
+
+.logo-dark {
+    display: none;
+}
+
+.nav__menu__btn {
+    font-size: 28px;
+    cursor: pointer;
+    display: none;
+}
+
+.nav__links {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.nav__links a {
+    color: var(--white);
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav__links a:hover {
+    color: var(--primary);
+}
+
+.header__container {
+    max-width: var(--max-width);
+    margin: auto;
+    min-height: 100vh;
+    padding-top: 120px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.header__content h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.header__content h2 {
+    font-size: 38px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.header__content p {
+    margin-bottom: 35px;
+}
+
+.header__image img {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* =========================
+   ABOUT
+========================= */
+.about {
+    background: #111827;
+}
+
+.about__container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 70px;
+}
+
+.about__image img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.about__content p {
+    margin: 15px 0;
+}
+
+.about__btn {
+    margin-top: 25px;
+}
+
+/* =========================
+   SERVICES
+========================= */
+.service {
+    background: #0B0F19;
+}
+
+.service__grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.service__card {
+    background: var(--dark-light);
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    transition: .4s;
+}
+
+.service__card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+}
+
+.service__card span {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.service__card h4 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+
+.service__image {
+    grid-column: span 2;
+}
+
+.service__image img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* =========================
+   POPULAR (CLASSES)
+========================= */
+.popular {
+    background: #111827;
+}
+
+.popular__grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.popular__card {
+    background: var(--dark-light);
+    padding: 25px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: .3s;
+    border: 1px solid var(--border);
+}
+
+.popular__card h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.popular__card span {
+    font-size: 24px;
+    color: var(--primary);
+}
+
+.popular__card:hover {
+    background: var(--primary);
+    color: #000;
+}
+
+.popular__card:hover p,
+.popular__card:hover span {
+    color: #000;
+}
+
+/* =========================
+   FACILITY
+========================= */
+.facility__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+.facility__image img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.facility__content {
+    padding: 80px;
+    background: linear-gradient(135deg, #00E5FF, #0097A7);
+    color: #000;
+}
+
+.facility__content h2 {
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.facility__content p {
+    margin-bottom: 20px;
+    color: #111;
+}
+
+/* =========================
+   MENTOR (COACHES)
+========================= */
+.mentor__container {
+    text-align: center;
+}
+
+.mentor__grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.mentor__card {
+    background: var(--dark-light);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    transition: 0.4s;
+}
+
+.mentor__card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+}
+
+.mentor__card img {
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.mentor__card h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* =========================
+   BANNER
+========================= */
+.banner {
+    background: #111827;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    padding: 0 5%;
+}
+
+.banner__content h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.banner__content a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: var(--dark-light);
+}
+
+.footer__container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+}
+
+.footer__col h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+.footer__logo img {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer__links a {
+    color: var(--gray);
+    transition: 0.3s;
+}
+
+.footer__links a:hover {
+    color: var(--primary);
+}
+
+.footer__links li span {
+    margin-right: 8px;
+    color: var(--primary);
+}
+
+.footer__bar {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE MEDIA QUERIES
+========================= */
+@media (max-width: 900px) {
+    .nav__menu__btn {
+        display: block;
+    }
+
+    .nav__links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--dark-light);
+        flex-direction: column;
+        padding: 30px;
+        gap: 20px;
+        display: none;
+    }
+
+    .nav__links.open {
+        display: flex;
+    }
+
+    .header__container,
+    .about__container,
+    .facility__container,
+    .banner,
+    .footer__container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .header__content h1 {
+        font-size: 42px;
+    }
+
+    .service__grid,
+    .popular__grid,
+    .mentor__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service__image {
+        grid-column: span 1;
+    }
+
+    .facility__content {
+        padding: 40px 20px;
+    }
+}
